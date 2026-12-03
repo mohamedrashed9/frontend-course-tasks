@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dollar Converter</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="container pt-5 mt-5">
+      <h1 class="text-center fs-3 fw-semibold mt-5 mb-4">Convert Dollar To L.E</h1>
+
+      <form onsubmit="return convertValue()">
+        <input type="text" id="dollar" class="form-control mb-4" />
+        <button type="submit" class="btn-solid theme-primary w-100">Convert</button>
+      </form>
+
+      <p id="result" class="fs-5 fw-bold mt-1"></p>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

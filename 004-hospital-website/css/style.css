@@ -10,8 +10,10 @@
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
-  align-content: center;
-  height: 70px;
+  align-items: center;
+  gap: 10px;
+  min-height: 70px;
+  padding: 10px 0;
   background-color: #212121;
 }
 
@@ -33,7 +35,9 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  height: 800px;
+  min-height: 800px;
+  padding: 40px 20px;
+  text-align: center;
   background-image: url(../media/task4_hero-background.jpg);
   background-size: cover;
   background-position: center;
@@ -54,7 +58,8 @@
 }
 
 .hero-section a {
-  margin-left: 20px;
+  display: inline-block;
+  margin: 0 10px 15px;
   padding: 15px 60px;
   border-radius: 5px;
   background-color: #6f0f41;
@@ -99,11 +104,11 @@
 .children-content img {
   width: 40%;
   height: 450px;
+  object-fit: cover;
   margin-bottom: 50px;
 }
 
 .children-content p {
-  width: 40%;
   width: 40%;
   font-family: monospace;
   font-size: 20px;
@@ -129,6 +134,7 @@
 .children-home-cards img {
   width: 100%;
   height: 450px;
+  object-fit: cover;
 }
 
 .children-home-cards .card p {
@@ -153,7 +159,8 @@
   align-items: center;
   background-image: url(../media/task4_contact\ us.gif);
   background-size: cover;
-  height: 700px;
+  min-height: 700px;
+  padding: 40px 0;
 }
 
 .contact-us,
@@ -204,8 +211,73 @@
 /* start footer home section */
 
 .footer {
-  height: 500px;
+  min-height: 500px;
   background-image: url(../media/task4_footer.jpg);
 }
 
 /* end footer home section */
+
+/* start responsive */
+
+@media (max-width: 768px) {
+  .nav-home {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .nav-home a {
+    margin: 0 10px;
+    font-size: 16px;
+  }
+
+  .hero-section {
+    min-height: 500px;
+  }
+
+  .hero-section h1 {
+    font-size: 30px;
+  }
+
+  .hero-section p {
+    margin-bottom: 40px;
+    font-size: 18px;
+  }
+
+  .hero-section a {
+    padding: 12px 30px;
+    font-size: 18px;
+  }
+
+  .children-home hr {
+    margin-bottom: 50px;
+  }
+
+  .children-content img,
+  .children-content p,
+  .children-home-cards .card {
+    width: 90%;
+  }
+
+  .children-content img,
+  .children-home-cards img {
+    height: 280px;
+  }
+
+  .children-content p {
+    margin-bottom: 30px;
+    font-size: 17px;
+  }
+
+  .contact-home,
+  .footer {
+    min-height: 500px;
+  }
+
+  .contact-us h2,
+  .your-email h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+}
+
+/* end responsive */

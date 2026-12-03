@@ -10,9 +10,12 @@ a {
 /* start header home section */
 
 .header-home {
-  height: 580px;
+  min-height: 580px;
+  padding-bottom: 40px;
+  box-sizing: border-box;
   background-image: url(../media/Mountain.jpg);
   background-size: cover;
+  background-position: center;
 }
 
 .header-content {
@@ -27,6 +30,8 @@ a {
 }
 
 .header-content a {
+  display: inline-block;
+  margin-bottom: 15px;
   color: white;
   font-family: "Times New Roman", Times, serif;
   background-color: #5b5ba9;
@@ -73,7 +78,41 @@ a {
 
 .enjoy-home img {
   width: 300px;
-  margin-right: 30px;
+  max-width: 90%;
+  margin: 0 15px 30px;
 }
 
 /* end enjoy home section  */
+
+/* start responsive */
+
+@media (max-width: 768px) {
+  .nav-home {
+    text-align: center;
+  }
+
+  .nav-home a {
+    font-size: 18px;
+    margin: 25px 10px 40px;
+  }
+
+  .header-content {
+    margin-top: 30px;
+    padding: 0 15px;
+  }
+
+  .header-content h2 {
+    font-size: 24px;
+  }
+
+  .header-content a {
+    margin: 0 8px 15px;
+  }
+
+  .enjoy-home p {
+    padding: 0 15px;
+    letter-spacing: 2px;
+  }
+}
+
+/* end responsive */

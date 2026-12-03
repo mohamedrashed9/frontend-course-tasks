@@ -4,6 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <style>
+      img,
+      video,
+      audio,
+      iframe,
+      textarea,
+      input,
+      select {
+        max-width: 100%;
+      }
+      img,
+      video {
+        height: auto;
+      }
+      fieldset {
+        min-width: 0;
+      }
+      textarea {
+        box-sizing: border-box;
+      }
+    </style>
   </head>
   <body>
     <!--start header home section-->
@@ -35,10 +56,10 @@
 
     <!--start media home section-->
     <main>
-      <img src="media/001.jpg" width="500 px" alt="html+css" />
+      <img src="media/001.jpg" width="500" alt="html+css" />
       <br />
 
-      <img src="media/002.avif" width="500 px" alt="html" />
+      <img src="media/002.avif" width="500" alt="html" />
       <hr />
       <br />
     </main>
@@ -100,8 +121,8 @@
           <th colspan="3">Adel</th>
         </tr>
       </tfoot>
-      <hr />
     </table>
+    <hr />
     <!--end table home section-->
 
     <!--start list home section-->
@@ -296,10 +317,8 @@
 
     <!-- start media tag -->
     <section>
-      <video controls muted width="450" height="400" preload="auto" poster="Media/sunsitcity.avif">
+      <video controls muted width="450" height="400" preload="auto" poster="media/sunsitcity.avif">
         <source src="media/video.mp4" />
-        <br />
-        <br />
       </video>
       <br />
       <audio controls muted loop>

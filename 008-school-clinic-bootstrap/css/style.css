@@ -1,12 +1,14 @@
 /* start header home section */
 .header-home {
   background-image: url(../media/task8_header.jpg);
-  height: 700px;
+  min-height: 700px;
+  padding-block: 1px 40px;
   background-size: cover;
 }
 .header-home h1 {
   width: 420px;
-  height: 400px;
+  max-width: 100%;
+  min-height: 400px;
   padding: 60px 45px;
   margin-top: 100px;
   margin-left: 100px;
@@ -19,15 +21,24 @@
   font-family: monospace;
   font-weight: 800;
 }
+@media (max-width: 767px) {
+  .header-home h1 {
+    margin-inline: auto;
+  }
+  .footer-home {
+    border-radius: 60px 60px 0 0;
+    padding-block: 60px;
+  }
+}
 @media (max-width: 575px) {
   .header-home {
+    min-height: 500px;
     background-position: right;
   }
   .header-home h1 {
-    width: 60%;
-    height: 240px;
-    margin-left: 80px;
-    margin-top: 150px;
+    width: 85%;
+    min-height: 240px;
+    margin-top: 120px;
     padding: 30px 10px;
     font-size: 24px;
     text-align: center;

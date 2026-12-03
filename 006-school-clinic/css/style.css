@@ -14,14 +14,18 @@
   background-image: url(../media/task6_header.jpg);
   background-size: cover;
   background-repeat: no-repeat;
-  height: 700px;
+  background-position: center;
+  min-height: 700px;
+  padding-bottom: 40px;
   font-family: monospace;
 }
 
 .nav {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-evenly;
   align-items: center;
+  gap: 10px;
 }
 .nav .logo img {
   width: 150px;
@@ -56,7 +60,8 @@
 }
 .card {
   width: 420px;
-  height: 400px;
+  max-width: 90%;
+  min-height: 400px;
   padding: 60px 45px;
   margin-top: 50px;
   margin-left: 240px;
@@ -341,3 +346,102 @@
 }
 
 /* end footer Section */
+
+/* start responsive */
+
+@media (max-width: 992px) {
+  .card {
+    margin-left: 8%;
+  }
+
+  .clinic-content {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .clinic-image img {
+    margin: auto;
+  }
+
+  .footer-top {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    min-height: 550px;
+  }
+
+  .nav {
+    padding: 10px;
+  }
+
+  .nav .logo img {
+    width: 110px;
+  }
+
+  .nav .links ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav .links a {
+    font-size: large;
+  }
+
+  .card {
+    min-height: auto;
+    margin: 30px auto 0;
+    padding: 35px 25px;
+    text-align: center;
+  }
+
+  .card h2 {
+    font-size: 30px;
+  }
+
+  .clinic-section {
+    padding: 60px 6%;
+  }
+
+  .touch-section {
+    clip-path: polygon(0 1%, 100% 0, 100% 98%, 0 100%);
+    padding-top: 60px;
+    padding-bottom: 80px;
+  }
+
+  .touch-section h2 {
+    font-size: 26px;
+  }
+
+  .touch-card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .footer {
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+/* end responsive */

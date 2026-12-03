@@ -10,6 +10,12 @@
       integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
       crossorigin="anonymous"
     />
+    <style>
+      #carouselExample {
+        max-width: 800px;
+        margin-inline: auto;
+      }
+    </style>
   </head>
   <body>
     <nav class="navbar md:navbar-expand bg-1" data-bs-theme="dark">
@@ -53,7 +59,7 @@
     </nav>
     <br />
 
-    <div id="carouselExample" class="carousel carousel-overlay slide w-50">
+    <div id="carouselExample" class="carousel carousel-overlay slide">
       <div class="carousel-inner rounded-5">
         <div class="carousel-item active">
           <img src="media/1.jpg" class="d-block w-100" alt="..." />
@@ -103,37 +109,43 @@
 
     <br />
     <div class="container-fluid">
-      <div class="row">
-        <section class="card md:col-4">
-          <img src="media/1.jpg" class="card-img-top" alt="pic1" />
-          <div class="card-body">
-            <h4 class="card-title">Card title</h4>
-            <p class="card-text">
-              Some quick example text to build on the card title and make up the bulk of the card’s content.
-            </p>
-            <a href="#" class="btn-solid theme-primary">Go somewhere</a>
-          </div>
-        </section>
-        <section class="card md:col-4">
-          <img src="media/2.jpg" class="card-img-top" alt="pic2" />
-          <div class="card-body">
-            <h4 class="card-title">Card title</h4>
-            <p class="card-text">
-              Some quick example text to build on the card title and make up the bulk of the card’s content.
-            </p>
-            <a href="#" class="btn-solid theme-primary">Go somewhere</a>
-          </div>
-        </section>
-        <section class="card md:col-4">
-          <img src="media/3.jpg" class="card-img-top" alt="pic3" />
-          <div class="card-body">
-            <h4 class="card-title">Card title</h4>
-            <p class="card-text">
-              Some quick example text to build on the card title and make up the bulk of the card’s content.
-            </p>
-            <a href="#" class="btn-solid theme-primary">Go somewhere</a>
-          </div>
-        </section>
+      <div class="row mb-5">
+        <div class="md:col-4 mb-4">
+          <section class="card h-100">
+            <img src="media/1.jpg" class="card-img-top" alt="pic1" />
+            <div class="card-body">
+              <h4 class="card-title">Card title</h4>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+            </div>
+          </section>
+        </div>
+        <div class="md:col-4 mb-4">
+          <section class="card h-100">
+            <img src="media/2.jpg" class="card-img-top" alt="pic2" />
+            <div class="card-body">
+              <h4 class="card-title">Card title</h4>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+            </div>
+          </section>
+        </div>
+        <div class="md:col-4 mb-4">
+          <section class="card h-100">
+            <img src="media/3.jpg" class="card-img-top" alt="pic3" />
+            <div class="card-body">
+              <h4 class="card-title">Card title</h4>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+            </div>
+          </section>
+        </div>
       </div>
     </div>
 

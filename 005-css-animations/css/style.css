@@ -1,17 +1,23 @@
 body {
+  --img-width: 400px;
+  --img-height: 350px;
+  --move-x: 500px;
+  --move-y: 500px;
   min-height: 100vh;
   position: relative;
   margin: 0;
+  overflow: hidden;
 }
 
 img {
-  width: 400px;
-  height: 350px;
+  width: var(--img-width);
+  height: var(--img-height);
   object-fit: cover;
   animation-play-state: paused;
 }
 
-img:hover {
+img:hover,
+img:active {
   animation-play-state: running;
 }
 
@@ -64,15 +70,15 @@ img:hover {
     height: 100px;
   }
   25% {
-    transform: translate(500px, 0);
+    transform: translate(var(--move-x), 0);
     border-radius: 50%;
   }
   50% {
-    transform: translate(500px, 500px);
+    transform: translate(var(--move-x), var(--move-y));
     border-radius: 0;
   }
   75% {
-    transform: translate(0, 500px);
+    transform: translate(0, var(--move-y));
     border-radius: 50%;
   }
   100% {
@@ -110,3 +116,42 @@ img:hover {
     box-shadow: 0 0 0 rgba(0, 0, 0, 0);
   }
 }
+
+/* start responsive */
+
+@media (max-width: 1100px) {
+  body {
+    --img-width: 280px;
+    --img-height: 240px;
+    --move-x: 350px;
+    --move-y: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    --img-width: 180px;
+    --img-height: 160px;
+    --move-x: calc(100vw - 160px);
+    --move-y: calc(100vh - 160px);
+  }
+
+  .move-box {
+    top: 15px;
+    left: 15px;
+  }
+
+  .pulse-box {
+    bottom: 15px;
+    right: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    --img-width: 130px;
+    --img-height: 115px;
+  }
+}
+
+/* end responsive */

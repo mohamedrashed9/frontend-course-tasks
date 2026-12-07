@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="page__image">
+        <img src="img/2.jpg" alt="Necklace" />
+      </div>
+
+      <div class="page__content">
+        <h1 class="title">Create Account</h1>
+        <p class="subtitle">Go ahead and sign up, let everyone know how awesome you are!</p>
+
+        <form class="form" action="success.html" method="get" onsubmit="return validateForm()">
+          <div id="alert" class="alert"></div>
+          <input type="text" id="user" name="user" placeholder="Name" />
+          <input type="text" id="email" name="email" placeholder="Email" />
+          <input type="password" id="pass" name="pass" placeholder="Password" />
+          <input type="password" id="confirm" name="confirm" placeholder="Confirm Password" />
+          <button type="submit" class="btn">Create Account</button>
+        </form>
+      </div>
+    </main>
+
+    <script src="js/register.js"></script>
+  </body>
+</html>

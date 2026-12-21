@@ -1,8 +1,0 @@
-Session 28 - 3 Buttons in Two Ways
-Mohamed Rashed
-
-Code:
-https://github.com/mohamedrashed9/frontend-course-tasks/tree/main/018-color-buttons
-
-Live Page:
-https://frontend-course-tasks.vercel.app/018-color-buttons/

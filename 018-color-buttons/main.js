@@ -1,0 +1,24 @@
+// Way 1
+
+document.querySelector("#red").onclick = function () {
+  document.querySelector(".demo").style.color = "red";
+};
+
+document.querySelector("#blue").onclick = function () {
+  document.querySelector(".demo").style.color = "blue";
+};
+
+document.querySelector("#green").onclick = function () {
+  document.querySelector(".demo").style.color = "green";
+};
+
+//==================================================
+
+// Way 2
+
+document.querySelectorAll(".ahmed").forEach(function (item) {
+  item.onclick = function () {
+    document.querySelector(".demo").style.color = item.dataset.color;
+    document.querySelector(".demo").style.textAlign = item.dataset.align;
+  };
+});

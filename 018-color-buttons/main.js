@@ -1,4 +1,4 @@
-// Way 1
+// Way 1: Colors
 
 document.querySelector("#red").onclick = function () {
   document.querySelector(".demo").style.color = "red";
@@ -14,7 +14,7 @@ document.querySelector("#green").onclick = function () {
 
 //==================================================
 
-// Way 2
+// Way 2: Positions
 
 document.querySelectorAll(".ahmed").forEach(function (item) {
   item.onclick = function () {
